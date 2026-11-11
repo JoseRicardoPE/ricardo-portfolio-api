@@ -1,7 +1,6 @@
 import { model, Schema } from "mongoose";
 import { Strength } from "./strength.interface.js";
 import { localizedTextSchema } from "../../shared/schemas/localized-text.schema.js";
-import { boolean } from "zod";
 
 const strengthSchema = new Schema<Strength>(
     {

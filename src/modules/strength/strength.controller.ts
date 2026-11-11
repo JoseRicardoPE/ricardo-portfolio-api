@@ -1,6 +1,5 @@
 import { RequestHandler } from "express";
 import { getStrengths } from "./strength.service.js";
-import { strengthSchema } from "./strength.validation.js";
  
 export const getStrengthsController: RequestHandler = async (req, res, next) => {
     try {
