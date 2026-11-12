@@ -16,6 +16,7 @@ app.use(
             'http://localhost:4200',
             'https://portfolioricardo.com',
             'https://www.portfolioricardo.com',
+            'https://ricardo-portfolio-zeta.vercel.app',
         ]
     }),
 );
