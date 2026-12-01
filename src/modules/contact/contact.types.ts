@@ -1,6 +1,4 @@
-export interface CreateContactMessageInput {
-    name: string;
-    email: string;
-    subject: string;
-    message: string;
-}
+import type { z } from 'zod';
+import type { contactMessageSchema } from './contact.validation.js';
+
+export type CreateContactMessageInput = z.infer<typeof contactMessageSchema>;

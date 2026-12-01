@@ -8,6 +8,7 @@ const contactMessageSchema = new Schema<IContactMessage>(
             type: String,
             required: true,
             trim: true,
+            minlength: 2,
             maxlength: 100,
         },
         email: {
@@ -21,12 +22,14 @@ const contactMessageSchema = new Schema<IContactMessage>(
             type: String,
             required: true,
             trim: true,
+            minlength: 2,
             maxlength: 150,
         },
         message: {
             type: String,
             required: true,
             trim: true,
+            minlength: 10,
             maxlength: 2000,
         },
         status: {
