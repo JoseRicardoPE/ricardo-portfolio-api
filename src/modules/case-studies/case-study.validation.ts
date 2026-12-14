@@ -3,7 +3,7 @@ import { localizedTextValidationSchema } from '../../shared/validations/localize
 
 const objectIdSchema = z.string().regex(/^[a-f\d]{24}$/i, 'Invalid project ID');
 
-export const caseStudyValidation = z.object({
+export const caseStudyValidation = z.strictObject({
     project: objectIdSchema,
     context: localizedTextValidationSchema,
     role: localizedTextValidationSchema,
@@ -14,7 +14,7 @@ export const caseStudyValidation = z.object({
     results: localizedTextValidationSchema,
 });
 
-export const caseStudySlugSchema = z.object({
+export const caseStudySlugSchema = z.strictObject({
     slug: z
         .string()
         .trim()
