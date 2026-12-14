@@ -2,7 +2,7 @@ import { z } from 'zod';
 
 import { TechnologyCategory } from './technology-category.enum.js';
 
-export const technologySchema = z.object({
+export const technologySchema = z.strictObject({
     name: z.string().trim().min(1).max(100),
     slug: z
         .string()
@@ -17,6 +17,6 @@ export const technologySchema = z.object({
     featured: z.boolean().default(false),
 });
 
-export const technologyQuerySchema = z.object({
+export const technologyQuerySchema = z.strictObject({
     category: z.enum(TechnologyCategory).optional(),
 });

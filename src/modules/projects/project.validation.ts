@@ -2,7 +2,7 @@ import { z } from 'zod';
 import { ProjectCategory } from './project-category.enum.js';
 import { localizedTextValidationSchema } from '../../shared/validations/localized-text.validation.js';
 
-export const projectSchema = z.object({
+export const projectSchema = z.strictObject({
     title: z.string().trim().min(1).max(100),
     slug: z
         .string()
@@ -21,7 +21,7 @@ export const projectSchema = z.object({
     order: z.number().int().min(0).default(0),
 });
 
-export const projectSlugSchema = z.object({
+export const projectSlugSchema = z.strictObject({
     slug: z
         .string()
         .trim()

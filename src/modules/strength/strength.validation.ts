@@ -1,7 +1,7 @@
 import { localizedTextValidationSchema } from "../../shared/validations/localized-text.validation.js";
 import { z } from "zod";
 
-export const strengthSchema = z.object({
+export const strengthSchema = z.strictObject({
     name: localizedTextValidationSchema,
     slug: z
         .string()
